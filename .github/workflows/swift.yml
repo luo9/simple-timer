@@ -1,5 +1,5 @@
 name: Build
-
+# 手动触发：测试并打包 Timer.app.zip
 on:
   workflow_dispatch:
 

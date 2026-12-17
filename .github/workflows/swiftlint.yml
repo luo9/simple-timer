@@ -1,5 +1,5 @@
 name: SwiftLint
-
+# PR 中修改 Swift 文件时运行 SwiftLint
 on:
   pull_request:
     paths:

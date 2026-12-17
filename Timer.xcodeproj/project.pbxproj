@@ -7,24 +7,13 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		40A85EF925A64C3100DA10CC /* alert-sound-3.caf in Resources */ = {isa = PBXBuildFile; fileRef = 40A85EF725A64C3100DA10CC /* alert-sound-3.caf */; };
-		40A85EFA25A64C3100DA10CC /* alert-sound-2.caf in Resources */ = {isa = PBXBuildFile; fileRef = 40A85EF825A64C3100DA10CC /* alert-sound-2.caf */; };
-		41A37D0724426E360078EA40 /* Credits.rtf in Resources */ = {isa = PBXBuildFile; fileRef = 41A37D0624426E360078EA40 /* Credits.rtf */; };
 		4C30BBFC1CA7C56500C45EBF /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4C30BBFB1CA7C56500C45EBF /* AppDelegate.swift */; };
 		4C30BBFE1CA7C56500C45EBF /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 4C30BBFD1CA7C56500C45EBF /* Assets.xcassets */; };
-		4C30BC141CA7D73C00C45EBF /* MainMenu.xib in Resources */ = {isa = PBXBuildFile; fileRef = 4C30BC121CA7D73C00C45EBF /* MainMenu.xib */; };
-		4C6F0F211CAA3D8600E9A6F7 /* MVLabel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4C6F0F201CAA3D8600E9A6F7 /* MVLabel.swift */; };
-		4C6F0F2A1CAA79EB00E9A6F7 /* alert-sound.caf in Resources */ = {isa = PBXBuildFile; fileRef = 4C6F0F291CAA79EB00E9A6F7 /* alert-sound.caf */; };
-		723C0C581E12211000E7AE1E /* MVUserDefaultsKeys.swift in Sources */ = {isa = PBXBuildFile; fileRef = 723C0C571E12211000E7AE1E /* MVUserDefaultsKeys.swift */; };
-		AA000001AAAA000100000001 /* TimerLogic.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000001AAAA000000000001 /* TimerLogic.swift */; };
 		AA000002AAAA000100000002 /* TimerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000002AAAA000000000002 /* TimerTests.swift */; };
 		BB000001BBBB000100000001 /* TimerUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB000001BBBB000000000001 /* TimerUITests.swift */; };
-		DD000002DDDD000200000001 /* Timer.sdef in Resources */ = {isa = PBXBuildFile; fileRef = DD000002DDDD000200000000 /* Timer.sdef */; };
-		CC000010CCCC001000000001 /* TimerUITestCase.swift in Sources */ = {isa = PBXBuildFile; fileRef = CC000010CCCC001000000000 /* TimerUITestCase.swift */; };
-		CC000011CCCC001100000001 /* TimerKeyboardInputTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = CC000011CCCC001100000000 /* TimerKeyboardInputTests.swift */; };
-		EE000001EEEE000100000001 /* SimpleWindow.swift in Sources */ = {isa = PBXBuildFile; fileRef = EE000001EEEE000100000000 /* SimpleWindow.swift */; };
-		EE000002EEEE000200000001 /* SimpleTimerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EE000002EEEE000200000000 /* SimpleTimerView.swift */; };
-		EE000003EEEE000300000001 /* SimpleTimerController.swift in Sources */ = {isa = PBXBuildFile; fileRef = EE000003EEEE000300000000 /* SimpleTimerController.swift */; };
+		EE000001EEEE000100000001 /* TimerModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = EE000001EEEE000100000000 /* TimerModel.swift */; };
+		EE000002EEEE000200000001 /* TimerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EE000002EEEE000200000000 /* TimerView.swift */; };
+		EE000003EEEE000300000001 /* TimerController.swift in Sources */ = {isa = PBXBuildFile; fileRef = EE000003EEEE000300000000 /* TimerController.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -45,28 +34,17 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
-		40A85EF725A64C3100DA10CC /* alert-sound-3.caf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "alert-sound-3.caf"; sourceTree = "<group>"; };
-		40A85EF825A64C3100DA10CC /* alert-sound-2.caf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "alert-sound-2.caf"; sourceTree = "<group>"; };
-		41A37D0624426E360078EA40 /* Credits.rtf */ = {isa = PBXFileReference; lastKnownFileType = text.rtf; path = Credits.rtf; sourceTree = "<group>"; };
 		4C30BBF81CA7C56500C45EBF /* Timer.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Timer.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		4C30BBFB1CA7C56500C45EBF /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
 		4C30BBFD1CA7C56500C45EBF /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		4C30BC021CA7C56500C45EBF /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
-		4C30BC131CA7D73C00C45EBF /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.xib; name = Base; path = Base.lproj/MainMenu.xib; sourceTree = "<group>"; };
-		4C6F0F201CAA3D8600E9A6F7 /* MVLabel.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = MVLabel.swift; sourceTree = "<group>"; };
-		4C6F0F291CAA79EB00E9A6F7 /* alert-sound.caf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "alert-sound.caf"; sourceTree = "<group>"; };
-		723C0C571E12211000E7AE1E /* MVUserDefaultsKeys.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = MVUserDefaultsKeys.swift; sourceTree = "<group>"; };
-		AA000001AAAA000000000001 /* TimerLogic.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimerLogic.swift; sourceTree = "<group>"; };
 		AA000002AAAA000000000002 /* TimerTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimerTests.swift; sourceTree = "<group>"; };
 		AA000004AAAA000400000001 /* TimerTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = TimerTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		BB000001BBBB000000000001 /* TimerUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimerUITests.swift; sourceTree = "<group>"; };
 		BB000003BBBB000300000001 /* TimerUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = TimerUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
-		CC000010CCCC001000000000 /* TimerUITestCase.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimerUITestCase.swift; sourceTree = "<group>"; };
-		CC000011CCCC001100000000 /* TimerKeyboardInputTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimerKeyboardInputTests.swift; sourceTree = "<group>"; };
-		DD000002DDDD000200000000 /* Timer.sdef */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = Timer.sdef; sourceTree = "<group>"; };
-		EE000001EEEE000100000000 /* SimpleWindow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SimpleWindow.swift; sourceTree = "<group>"; };
-		EE000002EEEE000200000000 /* SimpleTimerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SimpleTimerView.swift; sourceTree = "<group>"; };
-		EE000003EEEE000300000000 /* SimpleTimerController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SimpleTimerController.swift; sourceTree = "<group>"; };
+		EE000001EEEE000100000000 /* TimerModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimerModel.swift; sourceTree = "<group>"; };
+		EE000002EEEE000200000000 /* TimerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimerView.swift; sourceTree = "<group>"; };
+		EE000003EEEE000300000000 /* TimerController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimerController.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -118,20 +96,11 @@
 			isa = PBXGroup;
 			children = (
 				4C30BBFB1CA7C56500C45EBF /* AppDelegate.swift */,
-				EE000001EEEE000100000000 /* SimpleWindow.swift */,
-				EE000002EEEE000200000000 /* SimpleTimerView.swift */,
-				EE000003EEEE000300000000 /* SimpleTimerController.swift */,
-				4C6F0F201CAA3D8600E9A6F7 /* MVLabel.swift */,
-				723C0C571E12211000E7AE1E /* MVUserDefaultsKeys.swift */,
-				AA000001AAAA000000000001 /* TimerLogic.swift */,
-				DD000002DDDD000200000000 /* Timer.sdef */,
+				EE000001EEEE000100000000 /* TimerModel.swift */,
+				EE000002EEEE000200000000 /* TimerView.swift */,
+				EE000003EEEE000300000000 /* TimerController.swift */,
 				4C30BBFD1CA7C56500C45EBF /* Assets.xcassets */,
 				4C30BC021CA7C56500C45EBF /* Info.plist */,
-				41A37D0624426E360078EA40 /* Credits.rtf */,
-				4C30BC121CA7D73C00C45EBF /* MainMenu.xib */,
-				4C6F0F291CAA79EB00E9A6F7 /* alert-sound.caf */,
-				40A85EF825A64C3100DA10CC /* alert-sound-2.caf */,
-				40A85EF725A64C3100DA10CC /* alert-sound-3.caf */,
 			);
 			path = Timer;
 			sourceTree = "<group>";
@@ -147,9 +116,7 @@
 		BB000005BBBB000500000001 /* TimerUITests */ = {
 			isa = PBXGroup;
 			children = (
-				CC000010CCCC001000000000 /* TimerUITestCase.swift */,
 				BB000001BBBB000000000001 /* TimerUITests.swift */,
-				CC000011CCCC001100000000 /* TimerKeyboardInputTests.swift */,
 			);
 			path = TimerUITests;
 			sourceTree = "<group>";
@@ -260,12 +227,6 @@
 			buildActionMask = 2147483647;
 			files = (
 				4C30BBFE1CA7C56500C45EBF /* Assets.xcassets in Resources */,
-				4C6F0F2A1CAA79EB00E9A6F7 /* alert-sound.caf in Resources */,
-				4C30BC141CA7D73C00C45EBF /* MainMenu.xib in Resources */,
-				40A85EF925A64C3100DA10CC /* alert-sound-3.caf in Resources */,
-				40A85EFA25A64C3100DA10CC /* alert-sound-2.caf in Resources */,
-				41A37D0724426E360078EA40 /* Credits.rtf in Resources */,
-				DD000002DDDD000200000001 /* Timer.sdef in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -290,13 +251,10 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				723C0C581E12211000E7AE1E /* MVUserDefaultsKeys.swift in Sources */,
-				4C6F0F211CAA3D8600E9A6F7 /* MVLabel.swift in Sources */,
 				4C30BBFC1CA7C56500C45EBF /* AppDelegate.swift in Sources */,
-				EE000001EEEE000100000001 /* SimpleWindow.swift in Sources */,
-				EE000002EEEE000200000001 /* SimpleTimerView.swift in Sources */,
-				EE000003EEEE000300000001 /* SimpleTimerController.swift in Sources */,
-				AA000001AAAA000100000001 /* TimerLogic.swift in Sources */,
+				EE000001EEEE000100000001 /* TimerModel.swift in Sources */,
+				EE000002EEEE000200000001 /* TimerView.swift in Sources */,
+				EE000003EEEE000300000001 /* TimerController.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -312,9 +270,7 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				CC000010CCCC001000000001 /* TimerUITestCase.swift in Sources */,
 				BB000001BBBB000100000001 /* TimerUITests.swift in Sources */,
-				CC000011CCCC001100000001 /* TimerKeyboardInputTests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -332,17 +288,6 @@
 			targetProxy = BB000002BBBB000200000001 /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
-
-/* Begin PBXVariantGroup section */
-		4C30BC121CA7D73C00C45EBF /* MainMenu.xib */ = {
-			isa = PBXVariantGroup;
-			children = (
-				4C30BC131CA7D73C00C45EBF /* Base */,
-			);
-			name = MainMenu.xib;
-			sourceTree = "<group>";
-		};
-/* End PBXVariantGroup section */
 
 /* Begin XCBuildConfiguration section */
 		4C30BC031CA7C56500C45EBF /* Debug */ = {

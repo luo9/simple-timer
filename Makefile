@@ -1,6 +1,7 @@
-SWIFTLINT := $(shell command -v swiftlint 2>/dev/null || echo mise exec -- swiftlint)
+APP := ./build/Release/Timer.app
+SIGN_OFF := CODE_SIGN_IDENTITY="" CODE_SIGNING_REQUIRED=NO
 
-.PHONY: default clean build open test uitest lint analyze format
+.PHONY: default clean build open package test uitest lint format
 
 default: clean build open
 
@@ -8,24 +9,25 @@ clean:
 	xcodebuild -quiet clean
 
 build:
-	xcodebuild -quiet build CODE_SIGN_IDENTITY="" CODE_SIGNING_REQUIRED=NO
+	xcodebuild -quiet build $(SIGN_OFF)
 
 open: build
-	open ./build/Release/Timer.app
+	open $(APP)
+
+# ad-hoc sign + zip → dist/Timer.app.zip
+package: build
+	codesign --force --deep --sign - $(APP)
+	mkdir -p dist && rm -f dist/Timer.app.zip
+	ditto -c -k --keepParent $(APP) dist/Timer.app.zip
 
 test:
-	xcodebuild -quiet test -scheme Timer -destination 'platform=macOS' CODE_SIGN_IDENTITY="" CODE_SIGNING_REQUIRED=NO
+	xcodebuild -quiet test -scheme Timer -destination 'platform=macOS,arch=arm64' $(SIGN_OFF)
 
 uitest:
-	xcodebuild -quiet test -scheme TimerUITests -destination 'platform=macOS' -allowProvisioningUpdates
+	xcodebuild -quiet test -scheme TimerUITests -destination 'platform=macOS,arch=arm64'
 
 lint:
-	$(SWIFTLINT)
-
-analyze:
-	xcodebuild build CODE_SIGN_IDENTITY="" CODE_SIGNING_REQUIRED=NO > /tmp/xcodebuild-timer.log 2>&1 || true
-	$(SWIFTLINT) analyze --compiler-log-path /tmp/xcodebuild-timer.log
+	swiftlint
 
 format:
-	$(SWIFTLINT) --fix
-
+	swiftlint --fix

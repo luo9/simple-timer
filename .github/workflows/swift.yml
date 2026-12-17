@@ -1,30 +1,17 @@
-name: Swift
+name: Build
 
 on:
   workflow_dispatch:
 
 jobs:
   build:
-
     runs-on: macos-26
-    env:
-      ACTIONS_ALLOW_USE_UNSECURE_NODE_VERSION: true
     steps:
-      - name: Checkout code
-        uses: actions/checkout@v6.0.2
-
-      - name: Clean project
-        run: xcodebuild clean
-
-      - name: Build project
-        run: xcodebuild build CODE_SIGN_IDENTITY="" CODE_SIGNING_REQUIRED=NO
-
-      - name: Zip up
-        run: |
-          cd ./build/Release/
-          zip -r "../../Timer.app.zip" "Timer.app/"
-      - name: upload artifact
-        uses: actions/upload-artifact@v7.0.1
+      - uses: actions/checkout@v6.0.2
+      - name: Test
+        run: make test
+      - name: Package
+        run: make package
+      - uses: actions/upload-artifact@v7.0.1
         with:
-          path: Timer.app.zip
-  
+          path: dist/Timer.app.zip
